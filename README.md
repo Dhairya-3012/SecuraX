@@ -1,8 +1,8 @@
 # SecuraX: An AI-Based Framework for Automated Source Code Vulnerability Detection, Multi-Class Classification, Severity Scoring and LLM-Assisted Code Refinement
 
-**Author:** Preet Makadiya  
+**Author:** Dhairyasinh Parmar  
 **Academic Role:** B.Tech Minor Project  
-**Guide / Advisor:** [GUIDE_NAME], [INSTITUTE_NAME]  
+**Guide / Advisor:** Dr.Shakti Mishra, Pandit Deendayal Energy University  
 **Project Classification:** Research Prototype (Academic Evaluation)
 
 ## Project Status: ✅ Audit & Validation Complete — Neuro-Symbolic Pipeline Verified
