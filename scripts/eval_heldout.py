@@ -225,7 +225,7 @@ def main():
         f.write("# SecuraX Held-Out Real Data (CVEFixes) Generalization Audit\n\n")
         f.write("**Audit Date:** 2026-11-07  \n")
         f.write("**Target:** Held-Out Before/After Vulnerability Pairs from CVEFixes Git Commits  \n")
-        f.write("**Author:** Preet Makadiya  \n\n")
+        f.write("**Author:** dhairyasinh parmar  \n\n")
 
         f.write("## 1. Experimental Methodology\n\n")
         f.write("To establish honest generalization performance on unseen production code, we evaluated 250 real-world before/after CVEFixes commit pairs (500 total functions) across 5 programming languages.\n\n")

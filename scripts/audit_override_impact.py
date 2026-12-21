@@ -76,7 +76,7 @@ def main():
     with open(md_p, "w", encoding="utf-8") as f:
         f.write("# Neuro-Symbolic Override Layer Impact & Safety Audit\n\n")
         f.write("**Audit Date:** 2026-11-07  \n")
-        f.write("**Author:** Preet Makadiya  \n\n")
+        f.write("**Author:** dhairyasinh parmar  \n\n")
 
         f.write("## 1. Relabeled Verdict Semantics\n\n")
         f.write("As mandated by the engineering review, the override layer has been strictly relabeled to preserve complete transparency:\n")

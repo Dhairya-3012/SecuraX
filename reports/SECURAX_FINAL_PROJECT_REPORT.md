@@ -6,7 +6,7 @@
 \vspace{1.5cm}
 
 **Submitted By:**  
-**Preet Makadiya** **[23BCP414]** And **Dhairyasinh Parmar**
+**dhairyasinh parmar** **[23BCP414]** And **Dhairyasinh Parmar**
 **[23BCP428]**  
 4td-Year Undergraduate Student  
 Department of Computer Science & Engineering
@@ -30,7 +30,7 @@ Pandit Deendayal Energy University
 
 ## Certificate
 
-This is to certify that the project report entitled **"SecuraX: AI-Powered Multi-Tier Vulnerability Intelligence & Code Repair"**, submitted by **Preet Makadiya** (Roll No. **23BCP414**) in partial fulfillment of the requirements for the award of the degree of **Bachelor of Technology in Computer Science & Engineering** at **Pandit Deendayal Energy University (PDEU), Gandhinagar**, is an authentic and original record of the research and engineering work carried out under my supervision and guidance.
+This is to certify that the project report entitled **"SecuraX: AI-Powered Multi-Tier Vulnerability Intelligence & Code Repair"**, submitted by **dhairyasinh parmar** (Roll No. **23BCP414**) in partial fulfillment of the requirements for the award of the degree of **Bachelor of Technology in Computer Science & Engineering** at **Pandit Deendayal Energy University (PDEU), Gandhinagar**, is an authentic and original record of the research and engineering work carried out under my supervision and guidance.
 
 To the best of my knowledge and belief, the matter presented in this report has not been submitted in part or in full to any other University or Institute for the award of any degree, diploma, or academic fellowship.
 
@@ -55,7 +55,7 @@ Pandit Deendayal Energy University, Gandhinagar
 
 ## Declaration
 
-I, **Preet Makadiya** (Roll No. **23BCP414**), student of Bachelor of Technology in Computer Science & Engineering (3rd Year) at **Pandit Deendayal Energy University (PDEU), Gandhinagar**, hereby declare that the minor project report titled **"SecuraX: AI-Powered Multi-Tier Vulnerability Intelligence & Code Repair"** is a genuine presentation of my own academic research and software engineering work carried out under the supervision of **[GUIDE_NAME]**, Department of Computer Science & Engineering, [INSTITUTE_NAME].
+I, **dhairyasinh parmar** (Roll No. **23BCP414**), student of Bachelor of Technology in Computer Science & Engineering (3rd Year) at **Pandit Deendayal Energy University (PDEU), Gandhinagar**, hereby declare that the minor project report titled **"SecuraX: AI-Powered Multi-Tier Vulnerability Intelligence & Code Repair"** is a genuine presentation of my own academic research and software engineering work carried out under the supervision of **[GUIDE_NAME]**, Department of Computer Science & Engineering, [INSTITUTE_NAME].
 
 I solemnly confirm that:
 
@@ -68,7 +68,7 @@ I solemnly confirm that:
 
 ---
 
-**Preet Makadiya**  
+**dhairyasinh parmar**  
 Roll No.: 23BCP414  
 Department of Computer Science & Engineering  
 Pandit Deendayal Energy University, Gandhinagar  
@@ -88,7 +88,7 @@ Finally, I express my heartfelt gratitude to my family and peers for their const
 
 \vspace{1.5cm}
 
-**Preet Makadiya**  
+**dhairyasinh parmar**  
 Gandhinagar, Gujarat
 
 ---

@@ -1,6 +1,6 @@
 # SecuraX: Limitations & Threats to Validity
 
-**Author:** Preet Makadiya (B.Tech Minor Project)  
+**Author:** dhairyasinh parmar (B.Tech Minor Project)  
 **Guide / Advisor:** [GUIDE_NAME], [INSTITUTE_NAME]  
 **Document:** `docs/audit/LIMITATIONS_AND_VALIDITY.md`  
 

@@ -1,7 +1,7 @@
 # Audit of Academic Citations & Unverified References
 
 **Audit Date:** 2026-11-07  
-**Author:** Preet Makadiya  
+**Author:** dhairyasinh parmar  
 
 All academic literature cited in `docs/audit/RELATED_WORK.md`, `README.md`, and project reports has been cross-referenced against official peer-reviewed conference and journal proceedings:
 - IEEE S&P (DiverseVul)

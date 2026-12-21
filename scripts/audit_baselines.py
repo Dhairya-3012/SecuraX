@@ -92,7 +92,7 @@ def main():
     with open(md_p, "w", encoding="utf-8") as f:
         f.write("# Baselines, Sample Sizes, and Uncertainty Audit\n\n")
         f.write("**Audit Date:** 2026-11-07  \n")
-        f.write("**Author:** Preet Makadiya  \n\n")
+        f.write("**Author:** dhairyasinh parmar  \n\n")
 
         f.write("## 1. Phase 3 CVSS Severity Scoring: Neural vs. Naive Baselines\n\n")
         f.write("A critical question in vulnerability severity regression is whether fine-tuned neural representations outperform simple statistical baselines.\n\n")

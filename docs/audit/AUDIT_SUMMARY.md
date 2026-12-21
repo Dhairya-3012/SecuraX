@@ -1,7 +1,7 @@
 # SecuraX — Comprehensive Audit & Technical Integrity Summary
 
 **Project:** SecuraX: An AI-Based Framework for Automated Source Code Vulnerability Detection, Multi-Class Classification, Severity Scoring and LLM-Assisted Code Refinement  
-**Author:** Preet Makadiya (B.Tech Minor Project)  
+**Author:** dhairyasinh parmar (B.Tech Minor Project)  
 **Project Guide:** `[GUIDE_NAME]`, Department of Computer Science & Engineering  
 **Institution:** `[INSTITUTE_NAME]`  
 **Date:** November 2026  
@@ -47,7 +47,7 @@ This comprehensive audit of **SecuraX** was conducted under strict engineering a
    - `📚 CWE Taxonomy & Mitigations`: MITRE 15-class semantic taxonomy with real-time search and mitigation playbooks.
    - `🛡️ Defensive Controls Studio`: Dedicated hard-negative & defensive control verification studio with 7 staging templates.
    - `📈 Scan Statistics`: Vulnerability distribution, CWE distribution, severity score statistics, pipeline execution metrics, and scan session history.
-   - `ℹ️ Architecture & Audit`: Complete academic project attribution (Preet Makadiya, B.Tech Minor Project), 7-phase architecture diagram, disclosure of constraints, and detailed audit findings.
+   - `ℹ️ Architecture & Audit`: Complete academic project attribution (dhairyasinh parmar, B.Tech Minor Project), 7-phase architecture diagram, disclosure of constraints, and detailed audit findings.
 
 ---
 

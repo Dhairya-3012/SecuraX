@@ -1,7 +1,7 @@
 # Baselines, Sample Sizes, and Uncertainty Audit
 
 **Audit Date:** 2026-11-07  
-**Author:** Preet Makadiya  
+**Author:** dhairyasinh parmar  
 
 ## 1. Phase 3 CVSS Severity Scoring: Neural vs. Naive Baselines
 

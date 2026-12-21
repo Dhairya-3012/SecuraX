@@ -341,7 +341,7 @@ def main():
         f.write("# SecuraX Data Leakage, Sample Balance, and Confidence Interval Audit\n\n")
         f.write("**Audit Date:** 2026-11-07  \n")
         f.write("**Target:** Phase 1 Binary Vulnerability Detection Splits & Evaluation  \n")
-        f.write("**Author:** Preet Makadiya  \n\n")
+        f.write("**Author:** dhairyasinh parmar  \n\n")
 
         f.write("## 1. Executive Summary of Leakage & Sample Validity\n\n")
         f.write("A rigorous audit was conducted across all 5 language-tier data splits (`train.csv`, `val.csv`, `test.csv`) to investigate data leakage, duplicate code overlap, class balance, and the statistical validity of reported performance metrics.\n\n")

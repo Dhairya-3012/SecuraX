@@ -113,7 +113,7 @@ def main():
     with open(md_p, "w", encoding="utf-8") as f:
         f.write("# Decision Threshold Selection and Policy Audit\n\n")
         f.write("**Audit Date:** 2026-11-07  \n")
-        f.write("**Author:** Preet Makadiya  \n\n")
+        f.write("**Author:** dhairyasinh parmar  \n\n")
 
         f.write("## 1. Threshold Selection Rule\n\n")
         f.write(f"In binary vulnerability triage, missing a real vulnerability (False Negative) is significantly more hazardous than flagging a questionable pattern for developer review (False Positive). Consequently, the primary evaluation metric is **Recall**.\n\n")

@@ -1,7 +1,7 @@
 # SecuraX: Presentation Slide Deck (10-Minute Technical Defense)
 
 **Topic:** Automated Source Code Vulnerability Detection, Classification, Severity Scoring & LLM-Assisted Refinement  
-**Author:** Preet Makadiya (B.Tech Minor Project)  
+**Author:** dhairyasinh parmar (B.Tech Minor Project)  
 **Project Guide:** [GUIDE_NAME], [INSTITUTE_NAME]  
 **Audience:** Technical Mentors, Evaluators, and Security Researchers  
 

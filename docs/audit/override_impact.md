@@ -1,7 +1,7 @@
 # Neuro-Symbolic Override Layer Impact & Safety Audit
 
 **Audit Date:** 2026-11-07  
-**Author:** Preet Makadiya  
+**Author:** dhairyasinh parmar  
 
 ## 1. Relabeled Verdict Semantics
 

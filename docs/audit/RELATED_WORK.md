@@ -1,6 +1,6 @@
 # Related Work & Verified Academic Citations
 
-**Author:** Preet Makadiya  
+**Author:** dhairyasinh parmar  
 **Academic Role:** B.Tech Minor Project  
 
 ---

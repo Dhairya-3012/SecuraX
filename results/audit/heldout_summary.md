@@ -2,7 +2,7 @@
 
 **Audit Date:** 2026-11-07  
 **Target:** Held-Out Before/After Vulnerability Pairs from CVEFixes Git Commits  
-**Author:** Preet Makadiya  
+**Author:** dhairyasinh parmar  
 
 ## 1. Experimental Methodology
 

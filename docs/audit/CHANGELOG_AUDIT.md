@@ -1,7 +1,7 @@
 # SecuraX Master Audit & Validation Changelog
 
 **Date:** 2026-11-07  
-**Author:** Preet Makadiya (B.Tech Minor Project)  
+**Author:** dhairyasinh parmar (B.Tech Minor Project)  
 **Advisor / Guide:** [GUIDE_NAME], [INSTITUTE_NAME]  
 **Branch:** `audit-fixes`  
 **Execution Environment:** macOS Apple Silicon, Python 3.13.1, CPU-Only Inference  

@@ -1,6 +1,10 @@
 # SecuraX: An AI-Based Framework for Automated Source Code Vulnerability Detection, Multi-Class Classification, Severity Scoring and LLM-Assisted Code Refinement
 
+<<<<<<< HEAD
 **Author:** Dhairyasinh Parmar  
+=======
+**Author:** dhairyasinh parmar  
+>>>>>>> 1e60535 (Changes)
 **Academic Role:** B.Tech Minor Project  
 **Guide / Advisor:** Dr.Shakti Mishra, Pandit Deendayal Energy University  
 **Project Classification:** Research Prototype (Academic Evaluation)

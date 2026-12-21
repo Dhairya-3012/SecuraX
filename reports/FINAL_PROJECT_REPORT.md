@@ -1,7 +1,7 @@
 # SecuraX: An AI-Based Multi-Tier Framework for Automated Source Code Vulnerability Detection, CWE Classification, CVSS Severity Scoring, and LLM-Assisted Code Refinement
 
 **Academic Final Project Report (B.Tech Minor Project)**  
-**Author:** Preet Makadiya  
+**Author:** dhairyasinh parmar  
 **Project Guide / Advisor:** [GUIDE_NAME], Department of Computer Science & Engineering  
 **Institution:** [INSTITUTE_NAME]  
 **Date:** November 2026  
