@@ -1,0 +1,66 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# ===== Virtual Environment & Secrets =====
+.venv/
+env/
+.env/
+.env
+!.env.example
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+*.ipynb_meta
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+._*
+Thumbs.db
+
+# ===== Data (large files, download separately) =====
+data/raw/
+data/processed/
+*.csv
+*.json
+*.jsonl
+!src/**/*.json
+
+# ===== Models (checkpoints are large) =====
+models/checkpoints/
+models/saved/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+
+# ===== HuggingFace cache =====
+.cache/
+~/.cache/huggingface/
+
+# ===== Logs & outputs =====
+logs/
+*.log
+wandb/
+runs/
+outputs/
+
+# ===== Misc =====
+*.tar.gz
+*.zip
+external/AIBugHunter/
+external/AIBugHunter/
